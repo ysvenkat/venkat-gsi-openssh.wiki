@@ -2,6 +2,8 @@
 This is the vendor branch for OpenSSH.
 Import new OpenSSH releases to this branch.
 <ul>
+<li>OPENSSH_6_9P1<br>
+  OpenSSH 6.9p1 imported to vendor branch.
 <li>OPENSSH_6_8P1<br>
   OpenSSH 6.8p1 imported to vendor branch.
 <li>OPENSSH_6_7P1<br>
@@ -190,6 +192,8 @@ Import new OpenSSH releases to this branch.
 ==Trunk==
 The trunk contains GSSAPI-enabled OpenSSH.
 <ul>
+<li>OPENSSH_6_9P1_GSSAPI_20150707<br />
+  Update to OpenSSH 6.9p1.
 <li>OPENSSH_6_8P1_GSSAPI_20150323<br>
   $GLOBUS_LOCATION/lib64/pkgconfig fix.
 <li>OPENSSH_6_8P1_GSSAPI_20150319<br>
