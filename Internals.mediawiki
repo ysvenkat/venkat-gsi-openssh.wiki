@@ -1,0 +1,76 @@
+This page documents the internals of GSI-OpenSSH.
+It provides an introduction for new GSI-OpenSSH developers/maintainers
+and provides technical details for GSI-OpenSSH users/administrators.
+
+== SSH Protocol ==
+
+OpenSSH (and thus GSI-OpenSSH) implements the Secure Shell (SSH) protocol, which is defined in the following RFCs:
+
+* RFC 4250: The Secure Shell (SSH) Protocol Assigned Numbers
+* RFC 4251: The Secure Shell (SSH) Protocol Architecture
+* RFC 4252: The Secure Shell (SSH) Authentication Protocol
+* RFC 4253: The Secure Shell (SSH) Transport Layer Protocol
+* RFC 4254: The Secure Shell (SSH) Connection Protocol
+
+For GSI-OpenSSH it is particularly important to understand that:
+* Key exchange and server authentication is performed by the SSH transport layer protocol.
+* Client authentication is performed by the SSH authentication protocol ("ssh-userauth").
+* Key exchange and server authentication is performed before client authentication.
+* The "ssh-userauth" protocol supports multiple attempts to authenticate using different authentication methods. The server tells the client the methods that are available, and the client keeps trying available methods until one succeeds or they all fail.
+* The transport layer protocol does not support multiple attempts. The server tells the client what key exchange methods are available, and the client chooses one. If it fails, the protocol terminates. 
+
+== GSSAPI ==
+
+The GSI authentication mechanism is provided via the GSSAPI:
+
+* RFC 2743: Generic Security Service Application Program Interface
+* RFC 2744: Generic Security Service API C-bindings
+
+For GSI-OpenSSH it is particularly important to understand that:
+* The GSSAPI provides a generic interface to security services such as Kerberos and GSI.
+* Clients call gss_init_sec_context() and servers call gss_accept_sec_context() repeatedly, exchanging opaque tokens between them, until GSS_S_FAILURE or GSS_S_COMPLETE is returned.
+* The security mechanism(s) provided by a GSSAPI implementation are identified by OIDs and can be determined via a call to gss_indicate_mechs().
+* Linking an application with multiple GSSAPI implementations will fail due to symbol conflicts, because each GSSAPI implementation defines the same function names. We can solve this problem using the [http://grid.ncsa.illinois.edu/gssapi-mechglue/ GSSAPI "mechglue" library].
+
+== GSSAPI for SSH ==
+
+SSH authentication and key exchange using GSSAPI mechanisms is specified in:
+
+* RFC 4462: GSS-API Authentication and Key Exchange for the SSH Protocol
+
+Notes:
+* RFC 4462 specifies the use of GSSAPI for both server authentication (in the SSH transport layer protocol) and client authentication (in the SSH authentication or "ssh-userauth" protocol).
+* GSSAPI server authentication replaces the need for SSH host keys and "known_hosts" files.
+* OpenSSH currently implements GSSAPI client authentication only.
+* OpenSSH currently supports only the Kerberos GSSAPI mechanism.
+* RFC 4462 specifies the following user authentication methods:
+** "gssapi-keyex": This method is used when key exchange and server authentication (in the SSH transport layer protocol) used GSSAPI and the GSSAPI context includes the client's (user's) identity (i.e., GSSAPI mutual authentication was performed). If the client identity is accepted and authorized, this method succeeds without needing to perform a second GSSAPI exchange. (OpenSSH does not implement this method.)
+** "gssapi-with-mic": This method performs the GSSAPI exchange to authenticate the client. (OpenSSH implements this method.)
+* Draft versions of RFC 4462 ([http://tools.ietf.org/html/draft-ietf-secsh-gsskeyex-06 draft-ietf-secsh-gsskeyex-06] and earlier) specified the following user authentication methods:
+** "external-keyx": The precursor to "gssapi-keyex". The difference is that "gssapi-keyex" includes a MIC (message integrity check) whereas "external-keyx" doesn't.
+** "gssapi": The precursor to "gssapi-with-mic". Again, the difference is that "gssapi-with-mic" includes a MIC (message integrity check) whereas "gssapi" doesn't.
+
+== Contents of the GSI Patches ==
+
+There are two GSI patches for OpenSSH.
+The patch submitted in OpenSSH [https://bugzilla.mindrot.org/show_bug.cgi?id=958 Bug 958] is the bare minimum required to add support for the GSI GSSAPI mechanism to OpenSSH's existing GSSAPI (Kerberos) support.
+The full GSI patch, available from http://grid.ncsa.illinois.edu/ssh/dl/patch/, contains the patch from OpenSSH [https://bugzilla.mindrot.org/show_bug.cgi?id=958 Bug 958] plus:
+* Simon Wilkinson's [http://www.sxw.org.uk/computing/patches/openssh.html GSSAPI patch for OpenSSH] which adds support for GSSAPI key exchange, "gssapi-keyex", and cascading credentials
+* PSC's [http://www.psc.edu/networking/projects/hpn-ssh/ High Performance Networking] (HPN) patch
+* support for globus_gss_assist_map_and_authorize()
+* <s>support for the draft "external-keyx" and "gssapi" for backwards compatibility with [https://sourceforge.net/projects/gsi-sshterm/ GSI-SSHTerm]</s> (removed March 2010 - GSI-OpenSSH 5.0 - [http://bugzilla.globus.org/globus/show_bug.cgi?id=6911 Bug 6911])
+* support for the [http://grid.ncsa.illinois.edu/gssapi-mechglue/ GSSAPI "mechglue" library]
+* Makefile targets for gsissh, gsiscp, and gsisftp
+* PAM user switching support (http://bugzilla.globus.org/globus/show_bug.cgi?id=6839)
+* expand_authorized_keys()
+* setting target username from GSSAPI context (i.e., "implicit" username)
+* "session hooks"
+* AFS_KRB5 support (still needed?)
+* enables GSSAPI methods by default
+
+== Contents of the GPT Package ==
+
+The GSI-OpenSSH GPT package contains the full GSI patch, plus the GPT packaging information, plus:
+* support for relocatability, by replacing hard-coded paths with paths based on $GLOBUS_LOCATION (see pathnames.c)
+* an ssh_config that enables only GSSAPI methods by default
+* configure script enables PAM and disables openssl-version-check by default
