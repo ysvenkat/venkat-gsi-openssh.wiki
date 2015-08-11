@@ -5,7 +5,7 @@ Never release without creating a CVS tag first.
 Read [http://cvsbook.red-bean.com/ The CVS Book] and/or [http://ximbiot.com/cvs/manual/ The CVS Manual].
 
 ==Setting up a CVS workspace==
-The following steps will setup a CVS workspace for the procedures documented on this page and the [[GSI-OpenSSH/GPT_Procedures|GPT Procedures]] page.
+The following steps will setup a CVS workspace for the procedures documented on this page and the [[GPT Procedures|GPT Procedures]] page.
   export CVSROOT=":ext:cilogon.cvs.sourceforge.net:/cvsroot/cilogon"
   cvs checkout gssapi-openssh
   cd gssapi-openssh/
@@ -117,7 +117,7 @@ new version is working, checkin the changes.  For example:
 <blockquote>
 cvs commit -m "merged OpenSSH 3.5p1 to trunk"
 </blockquote>
-<li>Add an entry for the new vendor branch tags on the [[GSI-OpenSSH/CVS_Tags|tags page]]
+<li>Add an entry for the new vendor branch tags on the [[CVS Tags|tags page]]
 if you haven't already.
 </ol>
 
@@ -132,7 +132,7 @@ following command in an up-to-date trunk workspace:
 cvs tag OPENSSH_3_5P1_GSSAPI_20021018
 </blockquote>
 with a tag name of the form OPENSSH_version_GSSAPI_date
-and update [[GSI-OpenSSH/CVS_Tags|this page]] with a description of the new tag.
+and update [[CVS Tags|this page]] with a description of the new tag.
 <li>To make the patch, you can use
 [[GSI-OpenSSH/make_gssapi_patch|this script]].
 It assumes the latest openssh distribution is untarred in your home
@@ -193,7 +193,7 @@ of the merge.
 
 Resolve all of the conflicts in each of the listed files, keeping notes as you go.
 
-Add an entry to [[GSI-OpenSSH/CVS_Tags#GPT-branch]] detailing your 
+Add an entry to [[CVS Tags#GPT-branch]] detailing your 
 merge action, along with noting conflicts that occurred and any 
 interesting changes you had to make to resolve them.
 
@@ -212,4 +212,4 @@ Try a test build/install.
   ./make_gpt_dist
   gpt-build -force -verbose gsi_openssh-*.tar.gz gcc64dbg
 
-See [[GSI-OpenSSH/GPT_Procedures]] for the next step: releasing GPT packages.
+See [[GPT Procedures]] for the next step: releasing GPT packages.
