@@ -1,0 +1,941 @@
+==OPENSSH_PORTABLE_DIST==
+This is the vendor branch for OpenSSH.
+Import new OpenSSH releases to this branch.
+<ul>
+<li>OPENSSH_6_8P1<br>
+  OpenSSH 6.8p1 imported to vendor branch.
+<li>OPENSSH_6_7P1<br>
+  OpenSSH 6.7p1 imported to vendor branch.
+<li>OPENSSH_6_6P1<br>
+  OpenSSH 6.6p1 imported to vendor branch.
+<li>OPENSSH_6_5P1<br>
+  OpenSSH 6.5p1 imported to vendor branch.
+<li>OPENSSH_6_4P1<br>
+  OpenSSH 6.4p1 imported to vendor branch.
+<li>OPENSSH_6_3p1_HPN14v1<br>
+  HPN14v1 ("Kitchen Sink") imported to vendor branch.
+<li>OPENSSH_6_3P1<br>
+  OpenSSH 6.3p1 imported to vendor branch.
+<li>OPENSSH_6_2P2_NERSC_ISSHD_20130722<br>
+  tag on OPENSSH_6_2P2_NERSC_ISSHD_20130627 branch for JimB's minor cleanup
+<li>OPENSSH_6_2P2_NERSC_ISSHD_20130627_ORIG<br>
+  tag on OPENSSH_6_2P2_NERSC_ISSHD_20130627 branch for ScottC's patch
+<li>OPENSSH_6_2P2_NERSC_ISSHD_20130627<br>
+  branch for https://code.google.com/p/auditing-sshd/ patch from Scott Campbell (LBL)
+<li>OPENSSH_6_2P2<br>
+  OpenSSH 6.2p2 imported to vendor branch.
+<li>OPENSSH_6_2P1<br>
+  OpenSSH 6.2p1 imported to vendor branch.
+<li>OPENSSH_6_1P1<br>
+  OpenSSH 6.1p1 imported to vendor branch.
+<li>OPENSSH_6_0P1<br>
+  OpenSSH 6.0p1 imported to vendor branch.
+<li>OPENSSH_5_9P1<br>
+  OpenSSH 5.9p1 imported to vendor branch.
+<li>OPENSSH_5_8P2<br>
+  OpenSSH 5.8p2 imported to vendor branch.
+<li>OPENSSH_5_8P1<br>
+  OpenSSH 5.8p1 imported to vendor branch.
+<li>OPENSSH_5_8P1_SIMON_20110125_HPN13v11<br>
+  http://www.psc.edu/networking/projects/hpn-ssh/openssh-5.8p1-hpn13v11.diff.gz
+<li>OPENSSH_5_8P1_SIMON_20110125<br>
+  http://www.sxw.org.uk/computing/patches/openssh-5.7p1-gsskex-all-20110125.patch
+<li>OPENSSH_5_8P1<br>
+  OpenSSH 5.8p1 imported to vendor branch.
+<li>OPENSSH_5_6P1<br>
+  OpenSSH 5.6p1 imported to vendor branch.
+<li>OPENSSH_5_5P1<br>
+  OpenSSH 5.5p1 imported to vendor branch.
+<li>OPENSSH_5_4P1<br>
+  OpenSSH 5.4p1 imported to vendor branch.
+<li>OPENSSH_5_3P1_SIMON_20100124<br>
+  http://www.sxw.org.uk/computing/patches/openssh-5.3p1-gsskex-all-20100124.patch
+<li>OPENSSH_5_3P1<br>
+  OpenSSH 5.3p1 imported to vendor branch.
+<li>OPENSSH_5_2P1_SIMON_20090726_HPN13V6<br>
+  http://www.psc.edu/networking/projects/hpn-ssh/openssh-5.2p1-hpn13v6.diff.gz
+<li>OPENSSH_5_2P1_SIMON_20090726<br>
+  http://www.sxw.org.uk/computing/patches/openssh-5.2p1-gsskex-all-20090726.patch
+<li>OPENSSH_5_2P1<br>
+  OpenSSH 5.2p1 imported to vendor branch.
+<li>OPENSSH_5_1P1_HPN13v5<br>
+  Branch off of OPENSSH_5_1P1 containing http://www.psc.edu/networking/projects/hpn-ssh/openssh-5.1p1-hpn13v5.diff.gz
+<li>OPENSSH_5_1P1<br>
+  OpenSSH 5.1p1 imported to vendor branch.
+<li>OPENSSH_5_0P1<br>
+  OpenSSH 5.0p1 imported to vendor branch.
+<li>OPENSSH_4_9P1<br>
+  OpenSSH 4.9p1 imported to vendor branch.
+<li>OPENSSH_4_7P1<br>
+  OpenSSH 4.7p1 imported to vendor branch.
+<li>OPENSSH_4_6P1_SIMON_20070312_HPN12v17<br>
+  This tag, off OPENSSH_4_6P1_SIMON_20070312_HPN12v16,
+  adds changes in the hpn12v17 patch.
+<li>OPENSSH_4_6P1_SIMON_20070312_HPN12v16<br>
+  This branch, off OPENSSH_4_6P1_SIMON_20070312, adds
+  http://www.psc.edu/networking/projects/hpn-ssh/openssh-4.6p1-hpn12v16.diff.gz
+<li>OPENSSH_4_6P1_SIMON_20070312<br>
+  This branch, off OPENSSH_PORTABLE_DIST, contains Simon's
+  http://www.sxw.org.uk/computing/patches/openssh-4.6p1-gsskex-20070312.patch
+<li>OPENSSH_4_6P1<br>
+  OpenSSH 4.6p1 imported to vendor branch.
+<li>OPENSSH_4_5P1_SIMON_20061220_HPN12V14<br>
+  This branch, off OPENSSH_4_5P1_SIMON_20061220, contains
+  http://www.psc.edu/networking/projects/hpn-ssh/openssh-4.5p1-hpn12v14.diff.gz
+<li>OPENSSH_4_5P1_SIMON_20061220<br>
+  This branch, off OPENSSH_PORTABLE_DIST, contains Simon's
+  http://www.sxw.org.uk/computing/patches/openssh-4.5p1-gsskex-20061220.patch
+<li>OPENSSH_4_5P1<br>
+  OpenSSH 4.5p1 imported to vendor branch.
+<li>OPENSSH_4_4P1_SIMON_20061002_HPN<br>
+  This branch, off OPENSSH_4_4P1_SIMON_20061002, adds
+  http://www.psc.edu/networking/projects/hpn-ssh/openssh-4.4p1-hpn12v13.diff.gz.
+<li>OPENSSH_4_4P1_SIMON_20061002<br>
+  This branch, off OPENSSH_PORTABLE_DIST, contains Simon's
+  http://www.sxw.org.uk/computing/patches/openssh-4.4p1-gsskex-20061002.patch.
+<li>OPENSSH_4_4P1<br>
+  OpenSSH 4.4p1 imported to vendor branch.
+<li>OPENSSH_4_3P2_SIMON-20060223<br>
+  This branch, off OPENSSH_PORTABLE_DIST, contains Simon's 
+  http://www.sxw.org.uk/computing/patches/openssh-4.3p2-gsskex-20060223.patch.
+<li>OPENSSH_4_3P2_HPN12<br>
+  This tag, on the OPENSSH_4_3P2_HPN branch, contains 
+  OpenSSH 4.3p2 patched with openssh-4.2p1-hpn12.diff.
+<li>OPENSSH_4_3P2_HPN11<br>
+  This tag, on the OPENSSH_4_3P2_HPN branch, contains 
+  OpenSSH 4.3p2 patched with openssh-4.2p1-hpn11-none.diff.
+<li>OPENSSH_4_3P2_HPN<br>
+  This branch, off OPENSSH_PORTABLE_DIST, contains an HPN patched
+  version of OpenSSH 4.3p2.
+<li>OPENSSH_4_3P2<br>
+  OpenSSH 4.3p2 imported to vendor branch.
+<li>OPENSSH_4_3P1<br>
+  OpenSSH 4.3p1 imported to vendor branch.
+<li>OPENSSH_4_3P1_HPN<br>
+  This branch, off OPENSSH_PORTABLE_DIST, contains an HPN patched
+  version of OpenSSH 4.3p1.
+<li>OPENSSH_4_2P1<br>
+  OpenSSH 4.2p1 imported to vendor branch.
+<li>OPENSSH_4_2P1_SIMON-20050926-2<br>
+  Simon's openssh-4.2p1-gsskex-20050926-2.patch,
+  implementing gssapi-keyex.
+<li>OPENSSH_4_2P1_SIMON-branch<br>
+  This branch, off OPENSSH_PORTABLE_DIST, contains Simon's GSSAPI
+  patched version of OpenSSH 4.2p1.
+<li>OPENSSH_4_1P1<br>
+  OpenSSH 4.1p1 imported to vendor branch.
+<li>OPENSSH_4_0P1<br>
+  OpenSSH 4.0p1 imported to vendor branch.
+<li>OPENSSH_3_9P1<br>
+  OpenSSH 3.9p1 imported to vendor branch.
+<li>OPENSSH_3_8_1P1<br>
+  OpenSSH 3.8.1p1 imported to vendor branch.
+<li>OPENSSH_3_8P1<br>
+  OpenSSH 3.8p1 imported to vendor branch.
+<li>OPENSSH_3_7_1P2<br>
+  OpenSSH 3.7.1p2 imported to vendor branch.
+<li>OPENSSH_3_7_1P1<br>
+  OpenSSH 3.7.1p1 imported to vendor branch.
+<li>OPENSSH_3_7P1<br>
+  OpenSSH 3.7p1 imported to vendor branch.
+<li>OPENSSH_3_6_1P2<br>
+    OpenSSH 3.6.1p2 imported to vendor branch
+<li>OPENSSH_3_6_1P2_SIMON-branch<br>
+  This branch, off OPENSSH_PORTABLE_DIST, contains Simon's GSSAPI
+  patched version of OpenSSH 3.6.1p2.
+<ul>
+<li>OPENSSH_3_6_1P2_SIMON_20030430<br>
+  Simon's openssh-3.6.1p2-gssapi-20030430.diff patch.
+</ul>    
+<li>OPENSSH_3_6_1P1_SIMON<br>
+  This branch, off OPENSSH_PORTABLE_DIST, contains Simon's GSSAPI patched
+  version of OpenSSH 3.6.1p1.
+<ul>
+<li>OPENSSH_3_6_1P1_SIMON_20030417<br>
+  Patch from Simon on Apr 17 2003 (not released?).
+<li>OPENSSH_3_6_1P1_SIMON_20030411<br>
+  Patch from Simon on Apr 11 2003 (not released).
+</ul>
+<li>OPENSSH_3_6_1P1<br>
+    OpenSSH 3.6.1p1 imported to vendor branch
+<li>OPENSSH_3_5P1<br>
+    OpenSSH 3.5p1 imported to vendor branch
+<li>OPENSSH_3_4P1_GSSAPI-branch<br>
+  This branch, off OPENSSH_PORTABLE_DIST, contains Simon's GSSAPI patched
+  version of OpenSSH 3.4p1.
+<ul>
+<li>OPENSSH_3_4P1_GSSAPI_20020627<br>
+  Simon's openssh-3.4p1-gssapi-20020627.diff patch.
+</ul>
+<li>OPENSSH_3_4P1<br>
+    OpenSSH 3.4p1 imported to vendor branch
+<li>OPENSSH_3_3P1<br>
+    OpenSSH 3.3p1 imported to vendor branch
+<li>OPENSSH_3_2_3P1_MSGHDR_FIX<br>
+   Patch to configure.ac and monitor_fdpass.c to fix Irix build problem
+   in OpenSSH 3.2.3p1, from OpenSSH mailing list.
+<li>OpenSSH_GSSAPI-branch<br>
+   This branch, off OPENSSH_PORTABLE_DIST, contains Simon's GSSAPI
+   patched version of OpenSSH 3.2.3p1.
+<li>OPENSSH_3_2_3P1<br>
+    OpenSSH 3.2.3p1 imported to vendor branch
+<li>OPENSSH_3_2_2P1<br>
+    OpenSSH 3.2.2p1 imported to vendor branch
+<li>OPENSSH_3_1P1<br>
+    OpenSSH 3.1p1 imported to vendor branch
+<li>OPENSSH_3_0_2P1<br>
+    OpenSSH 3.0.2p1 imported to vendor branch
+</ul>
+
+==Trunk==
+The trunk contains GSSAPI-enabled OpenSSH.
+<ul>
+<li>OPENSSH_6_8P1_GSSAPI_20150323<br>
+  $GLOBUS_LOCATION/lib64/pkgconfig fix.
+<li>OPENSSH_6_8P1_GSSAPI_20150319<br>
+  Update to OpenSSH 6.8p1.
+  Add -Wno-deprecated-declarations on MacOS to eliminate messages about OpenSSL APIs being deprecated by Apple.
+<li>OPENSSH_6_7P1_GSSAPI_20141008<br>
+  Update to OpenSSH 6.7p1.
+  Use libtool/pkg-config instead of globus-makefile-header in configure.ac.
+  Disable usage-stats collection by default.
+<li>OPENSSH_6_6P1_GSSAPI_20140916<br>
+  Minor configure.ac fixes for GT 6.0 compat.
+<li>OPENSSH_6_6P1_GSSAPI_20140522<br>
+  NERSC_MOD wfd_isatty fix: http://lists.globus.org/pipermail/gsi-openssh-commit/2014-May/000505.html
+<li>OPENSSH_6_6P1_GSSAPI_20140318<br>
+  OpenSSH 6.6p1 merged to trunk.
+<li>OPENSSH_6_5P1_GSSAPI_20140130<br>
+  OpenSSH 6.5p1 merged to trunk.
+<li>OPENSSH_6_4P1_GSSAPI_20131109<br>
+  Remove cipher-ctr-mt.c because of hanging during testing.
+<li>OPENSSH_6_4P1_GSSAPI_20131108<br>
+  OpenSSH 6.4p1 merged to trunk.
+<li>OPENSSH_6_3P1_GSSAPI_20130916<br>
+  OpenSSH 6.3p1 + HPN14v1 (with cipher-ctr-mt) merged to trunk.
+<li>OPENSSH_6_2P2_GSSAPI_20130903<br>
+  NMOD (iSSHD) getenv patch from Jon Siwek (NCSA).
+<li>OPENSSH_6_2P2_GSSAPI_20130729<br>
+  NMOD_3.12 merged to trunk.
+<li>OPENSSH_6_2P2_GSSAPI_20130516<br>
+  Update to OpenSSH 6.2p2.
+<li>OPENSSH_6_2P1_GSSAPI_20130327<br>
+  Update to OpenSSH 6.2p1.
+  PermitPAMUserChange pwcopy() fix.
+<li>OPENSSH_6_1P1_GSSAPI_20120903<br>
+  Update to OpenSSH 6.1p1.
+<li>OPENSSH_6_0P1_GSSAPI_20120527<br>
+  Update configure script to always add -lcrypto (https://bugzilla.mcs.anl.gov/globus/show_bug.cgi?id=7255).
+<li>OPENSSH_6_0P1_GSSAPI_20120422<br>
+  Update to OpenSSH 6.0p1.
+<li>OPENSSH_5_9P1_GSSAPI_20110906<br>
+  Update to OpenSSH 5.9p1 (with local update to version.h).
+<li>OPENSSH_5_8P2_GSSAPI_20110531<br>
+  release new patch against updated OpenSSH 5.8p2 release
+  (Incorrect version identifier in 5.8p2 release)
+  http://lists.mindrot.org/pipermail/openssh-unix-announce/2011-May/000106.html
+<li>OPENSSH_5_8P2_GSSAPI_20110502<br>
+  Update to OpenSSH 5.8p2 (with local update to version.h).
+<li>OPENSSH_5_8P1_GSSAPI_20110304<br>
+  Fix for https://bugzilla.mcs.anl.gov/globus/show_bug.cgi?id=7143
+<li>OPENSSH_5_8P1_GSSAPI_20110226<br>
+  Update to OpenSSH 5.8p1.
+  Update to HPN13v11 (without cipher-ctr-mt).
+  Update to OPENSSH_5_8P1_SIMON_20110125.
+<li>OPENSSH_5_6P1_GSSAPI_20110110<br>
+  Make all Globus Usage library errors non-fatal (https://bugzilla.mcs.anl.gov/globus/show_bug.cgi?id=7111).
+<li>OPENSSH_5_6P1_GSSAPI_20101116<br>
+  Add GSSAPIServerIdentity option (https://bugzilla.mcs.anl.gov/globus/show_bug.cgi?id=7108).
+  Clean up -lglobus_usage handling in configure.ac.
+<li>OPENSSH_5_6p1_GSSAPI_20100825<br>
+  Update to OpenSSH 5.6p1.
+<li>OPENSSH_5_5p1_GSSAPI_20100810<br>
+  Patch for threaded builds (https://bugzilla.mcs.anl.gov/globus/show_bug.cgi?id=7081).
+<li>OPENSSH_5_5p1_GSSAPI_20100420<br>
+  Update to OpenSSH 5.5p1.
+<li>OPENSSH_5_4p1_GSSAPI_20100310<br>
+  Update to OpenSSH 5.4p1.
+<li>OPENSSH_5_3P1_GSSAPI_20100305<br>
+  Added usage metrics reporting via the Globus Usage library.<br>
+  Dropped support for old gssapi and external-keyx methods.<br>
+  Fix gssapi-with-mic versus gssapi-keyex reported to syslog.<br>
+  Note: version.h contains GLOBUS_GSSAPI_20100106. Oops!<br>
+<li>OPENSSH_5_3P1_GSSAPI_20091019<br>
+  Update to cascading credentials support (https://bugzilla.mcs.anl.gov/globus/show_bug.cgi?id=6785)
+<li>OPENSSH_5_3P1_GSSAPI_20091001<br>
+  Update to OpenSSH 5.3p1.
+<li>OPENSSH_5_2P1_GSSAPI_20090928<br>
+  Support cascading credentials for GSI (https://bugzilla.mcs.anl.gov/globus/show_bug.cgi?id=6785)  
+<li>OPENSSH_5_2P1_GSSAPI_20090924<br>
+  Fix Kerberos AIX compile error.
+<li>OPENSSH_5_2P1_GSSAPI_20090904<br>
+  PermitPAMUserChange fixes. (https://bugzilla.mcs.anl.gov/globus/show_bug.cgi?id=6839)
+<li>OPENSSH_5_2P1_GSSAPI_20090831<br>
+  Merged OPENSSH_5_2P1_SIMON_20090726_HPN13V6 to trunk.
+  Disabled multi-threaded AES-CTR routines from HPN due to hang.
+  Also includes PAM user switching support (https://bugzilla.mcs.anl.gov/globus/show_bug.cgi?id=6839).
+<li>OPENSSH_5_2P1_GSSAPI_20090506<br>
+  Fix bug that disabled gssapi-keyex, external-keyx, and gssapi methods on the client-side.
+<li>OPENSSH_5_2P1_GSSAPI_20090401<br>
+  accept empty identity_buffer from globus_gss_assist_map_and_authorize (http://bugzilla.globus.org/globus/show_bug.cgi?id=6687)
+<li>OPENSSH_5_2P1_GSSAPI_20090225<br>
+  Update to OpenSSH 5.2p1.
+<li>OPENSSH_5_1P1_GSSAPI_20080923<br>
+  Fix bug in configure script that caused failures when not using GSI.
+<li>OPENSSH_5_1P1_GSSAPI_20080727<br>
+  Update to OpenSSH 5.1p1.
+<li>OPENSSH_5_0P1_GSSAPI_20080701<br>
+  Add server-side GSSAPIDelegateCredentials option ([http://bugzilla.ncsa.uiuc.edu/show_bug.cgi?id=376 Bug 376]).
+<li>OPENSSH_5_0P1_GSSAPI_20080403<br>
+  Update to OpenSSH 5.0p1.
+<li>OPENSSH_4_9P1_GSSAPI_20080401<br>
+  Update to OpenSSH 4.9p1.
+<li>OPENSSH_4_7P1_GSSAPI_20080313<br>
+  Update to http://www.psc.edu/networking/projects/hpn-ssh/openssh-4.7p1-hpn13v1.diff.gz
+<li>OPENSSH_4_7P1_GSSAPI_20071204<br>
+  Updated from hpn12v18 to hpn12v20.
+<li>OPENSSH_4_7P1_GSSAPI_20071004<br>
+  Fix configure.ac typo. http://bugzilla.ncsa.uiuc.edu/show_bug.cgi?id=374
+<li>OPENSSH_4_7P1_GSSAPI_20070912<br>
+  Updated to openssh-4.7p1 and hpn12v18.
+<li>OPENSSH_4_6P1_GSSAPI_20070328<br>
+Fixed
+<a href="http://bugzilla.globus.org/bugzilla/show_bug.cgi?id=5142">Bug
+5142</a>.
+Updated to hpn12v17.
+<li>OPENSSH_4_6P1_GSSAPI_20070314<br>
+  Updated to openssh-4.6p1, hpn12v16, and gsskex-20070312.
+<li>OPENSSH_4_5P1_20070218<br>
+  Update to match empty username patch in
+  <a href="http://bugzilla.mindrot.org/show_bug.cgi?id=1100">Bug 1100</a>,
+  fixing problem with accepting empty usernames for gssapi-with-mic method.
+  Fix some AIX build problems.
+<li>OPENSSH_4_5P1_20070215<br>
+  Updated to hpn12v14.  Applied Simon's openssh-4.5p1-gsskex-20061220.patch.
+  Added sshd_config GssapiCredentialsPath option as requested in 
+  <a href="http://bugzilla.ncsa.uiuc.edu/show_bug.cgi?id=348">Bug 348</a>.
+<li>OPENSSH_4_5P1_20061110<br>
+  Ported to OpenSSH 4.5p1.
+<li>OPENSSH_4_4P1_20061110<br>
+  Updates from OPENSSH_4_4P1_SIMON_20061002_HPN branch.
+<li>OPENSSH_4_4P1_20060928<br>
+  Ported to OpenSSH 4.4p1.
+<li>OPENSSH_4_3P2_20060726<br>
+  Updated with HPN12 patch.
+  Updated to use globus_gss_assist_map_and_authorize() if available.
+<li>OPENSSH_4_3P2_20060510<br>
+  Updated with Simon's openssh-4.3p2-gsskex-20060223.patch.
+  Added support for GsiAllowLimitedProxy sshd_config option.
+  Replace erroneous #elsif with #elif.
+<li>OPENSSH_4_3P2_20060213<br>
+  Ported to OpenSSH 4.3p2.
+<li>OPENSSH_4_2P1_GSSAPI_20051220<br>
+  Adds Simon's openssh-4.2p1-gsskex-20050926-2.patch, implementing
+  gssapi-keyex, from tag OPENSSH_4_2P1_SIMON-20050926-2.
+  Also adds openssh-4.2p1-hpn11-none.diff, High Performance Enabled
+  SSH, from
+  <a href="http://www.psc.edu/networking/projects/hpn-ssh/">http://www.psc.edu/networking/projects/hpn-ssh/</a>.
+<li>OPENSSH_4_2P1_GSSAPI_20050905<br>
+  GSSAPI patch ported to OpenSSH 4.2p1.
+  Check for gethostbyname() NULL return value in resolve_localhost().
+  Fixed a few compiler warnings on type signedness and uninitialized
+  pointer variables.
+<li>OPENSSH_4_1P1_GSSAPI_20050607<br>
+  Fix a bug in OPENSSH_4_1P1_GSSAPI_20050526 where
+  SSH2_MSG_KEXGSS_COMPLETE was no longer being sent.
+<li>OPENSSH_4_1P1_GSSAPI_20050526<br>
+  GSSAPI patch ported to OpenSSH 4.1p1.
+  Fix gss_accept_sec_context() return value check to match Internet
+  Draft and give us better error handling.
+<li>OPENSSH_4_0P1_GSSAPI_20050312<br>
+  GSSAPI patch ported to OpenSSH 4.0p1.
+  Dropped GSSAPI backward compatibility support for OpenSSH 3.6.1 and
+  earlier.
+<li>OPENSSH_3_9P1_GSSAPI_20040818<br>
+  GSSAPI patch ported to OpenSSH 3.9p1.
+  Fix server segmentation fault triggered by old clients when GSSAPI
+  authentication fails
+  (<a href="https://bugzilla.ncsa.uiuc.edu/show_bug.cgi?id=244">Bug 244</a>).
+  If client or server don't have valid GSSAPI credentials, then don't
+  attempt GSSAPI user authentication methods.
+<li>OPENSSH_3_8_1P1_GSSAPI_20040713<br>
+  Security fix for <a
+  href="http://grid.ncsa.uiuc.edu/ssh/implicitlogin.adv">implicitlogin.adv</a>.
+  Fix hostname resolution for GSSAPI userauthentication, to always use
+  fully-qualified hostnames.
+<li>OPENSSH_3_8_1P1_GSSAPI_20040629<br>
+  Fix GSSAPI key exchange to not abort when given a limited GSI proxy
+  but to complete successfully and simply not accept the limited GSI
+  proxy for user authentication, falling back to non-GSI user
+  authentication methods
+  (<a href="https://bugzilla.ncsa.uiuc.edu/show_bug.cgi?id=236">Bug 236</a>).
+  Pass variants on LD_LIBRARY_PATH (LIBPATH, SHLIB_PATH,
+  LD_LIBRARYN32_PATH, LD_LIBRARY64_PATH) to child processes
+  (<a href="https://bugzilla.ncsa.uiuc.edu/show_bug.cgi?id=238">Bug 238</a>).
+<li>OPENSSH_3_8_1P1_GSSAPI_20040505<br>
+  GSSAPI patch ported to OpenSSH 3.8p1.
+  Added configure.ac fix for Darwin build.
+<li>OPENSSH_3_8P1_GSSAPI_20040423<br>
+  Added several mechglue fixes.
+<li>OPENSSH_3_8P1_GSSAPI_20040422<br>
+  Added work-around for OpenSSH xlc compilation problem on AIX 5.2.
+<li>OPENSSH_3_8P1_GSSAPI_20040305<br>
+  Wrap environment clearning code in #ifndef GSI because GSI gets
+  configuration information from the environment.  Fixes bug in sftp
+  subsystem introduced with new environment clearning code in OpenSSH
+  3.8p1.
+<li>OPENSSH_3_8P1_GSSAPI_20040304<br>
+  Some minor cleanup (remove unneeded #includes, etc.).
+  Fix bug in GSI code triggered when PAM support compiled in but
+  UsePam no in sshd_config.
+<li>OPENSSH_3_8P1_GSSAPI_20040224<br>
+  GSSAPI patch ported to OpenSSH 3.8p1.
+  Support added for gssapi-with-mic userauth method with compat
+  support for old gssapi method.
+<li>OPENSSH_3_7_1P2_GSSAPI_20040224<br>
+  Fixed bug in implicit username handling when only gssapi
+  authentication is attempted.
+  Replaced '==' with '=' in configure.ac (bad /bin/sh syntax).
+<li>OPENSSH_3_7_1P2_GSSAPI_20040123<br>
+  Fixed bug in GSSAPI localhost handling.
+<li>OPENSSH_3_7_1P2_GSSAPI_20040119<br>
+  Removed GSSAPI support for protocol 1.
+  Fixed bug where client would attempt external-keyx even when GSSAPI
+  key exchange was not performed, causing compatibility problems
+  between GSSAPI mechanisms.
+  Added NCSA_GSSAPI comment in version string for debugging purposes.
+  Added gsisftp install target.
+  Added --with-globus-static configure option to link statically with
+  Globus GSI libraries.
+  Fixed misleading "Protocol error: didn't expect packet type 34"
+  message.
+<li>OPENSSH_3_7_1P2_GSSAPI_20031111<br>
+  GSSAPI patch ported to OpenSSH 3.7.1p2.
+<li>OPENSSH_3_7_1P1_GSSAPI_20030916<br>
+  GSSAPI patch ported to OpenSSH 3.7.1p1.
+<li>OPENSSH_3_7P1_GSSAPI_20030916<br>
+  GSSAPI patch ported to OpenSSH 3.7p1.
+  Significant reformatting to match with GSSAPI code
+  in OpenSSH 3.7p1 release.
+  Implemented GssapiAuthentication client-side config option.
+<li>OPENSSH_3_6_1P2_GSSAPI_20030806<br>
+  Same as OPENSSH_3_6_1P2_GSSAPI_20030721.
+  Link dynamically with Globus libraries.
+  Export LD_LIBRARY_PATH in child environment so sftp-server
+  and scp will work when dynamically linked with Globus libraries.
+  Path from Olle Mulmo for session hook bugfix.
+<li>OPENSSH_3_6_1P2_GSSAPI_20030505<br>
+  Merged with OpenSSH 3.6.1p2 and Simon's
+  openssh-3.6.1p2-gssapi-20030430.diff patch.
+<li>OPENSSH_3_6_1P1_GSSAPI_20030425<br>
+  Merged <a href="http://www-unix.globus.org/mail_archive/gsi-openssh/2003/04/msg00003.html">Session hook patch from Olle Mulmo</a>.
+<li>OPENSSH_3_6_1P1_GSSAPI_20030421<br>
+  Merged with Simon's Apr 17 2003 patch.
+<li>OPENSSH_3_6_1P1_GSSAPI_20030408<br>
+  Merged with OpenSSH 3.6.1p1.
+<li>OPENSSH_3_5P1_GSI_20030317<br>
+  Use getpeername() instead of gethostbyname() to work with
+  round-robin DNS.
+<li>OPENSSH_3_5P1_GSI_20030227<br>
+  Put gethostbyname() on target hostname back in for compatibility with GSI.  
+<li>OPENSSH_3_5P1_GSI_20030203<br>
+  Fix for GT 2.2 GSS Assist module activation.
+<li>OPENSSH_3_5P1_GSI_20021108<br>
+  Fix for compatibility with 4/17/01 GSI distribution.
+<li>OPENSSH_3_5P1_GSI_20021029<br>
+  Adds Jim Barlow's AFS Kerberos aklog patch.
+<li>OPENSSH_3_5P1_GSI_20021018<br>
+  First GSI patch based on OpenSSH 3.5p1.
+<li>OPENSSH_3_4P1_GSI_20021008<br>
+  Fix mechglue OID bug.
+<li>OPENSSH_3_4P1_GSI_20021002<br>
+  Add support for GssapiKeyExchange option on client side.
+  Initialize mechglue on sshd startup before switching to privsep mode.
+<li>OPENSSH_3_4P1_GSI_20020930<br>
+  Make multiple attempts in userauth_gssapi(); one for each mechanism.
+<li>OPENSSH_3_4P1_GSI_20020926<br>
+  Bugfix for GSI proxy delegation: X509_USER_DELEG_PROXY was being
+  exported instead of X509_USER_PROXY.
+<li>OPENSSH_3_4P1_GSI_20020924<br>
+  Bugfix for buffer overflow on new hostname code from
+  OPENSSH_3_4P1_GSI_20020923.
+<li>OPENSSH_3_4P1_GSI_20020923<br>
+  Initial mechglue support.  IA64 bugfix.  localhost bugfix.
+  remove insecure DNS queries.  implicit username on gssapi auth bugfix.
+  cleanup cred file on exit.
+<li>OPENSSH_3_4P1_GSI_20020701<br>
+  First GSI patch based on OpenSSH 3.4p1.  Works with privilege separation.
+<li>OPENSSH_3_3P1_GSI_20020621<br>
+  First GSI patch based on OpenSSH 3.3p1
+<li>OPENSSH_3_2_3P1_GSI_3<br>
+  GSI OpenSSH patch based on OpenSSH 3.2.3p1 (version 3):
+  installs gsissh/gsiscp, also includes fixes for some memory
+  management errors in empty username code
+<li>OPENSSH_3_2_3P1_GSI_2<br>
+  GSI OpenSSH patch based on OpenSSH 3.2.3p1 (version 2):
+  includes MSGHDR_FIX and feature-specific user config files.
+<li>OPENSSH_3_1P1_GSSAPI<br>
+  GSI OpenSSH patch released based on OpenSSH 3.1p1
+<li>OPENSSH_3_0_2P1_GSSAPI<br>
+  GSI OpenSSH patch released based on OpenSSH 3.0.2p1
+</ul>
+
+==GPT-branch==
+This is the branch for the GSI OpenSSH GPT package.
+It is a branch off of OPENSSH_3_1P1_GSSAPI_GPT-branch for historical reasons.
+
+<pre>
+    2013/11/08
+    ----------
+      Action: Merge
+        - orig base: OPENSSH_6_2P1_GSSAPI_20131108
+        - new base:  OPENSSH_6_4P1_GSSAPI_20131109
+      Conflicts:
+        version.h: update version string as usual
+
+
+    2013/11/08
+    ----------
+      Action: Merge
+        - orig base: OPENSSH_6_2P1_GSSAPI_20130327
+        - new base:  OPENSSH_6_4P1_GSSAPI_20131108
+      Conflicts:
+        Makefile.in: new FIXALGORITHMSCMD near GPT DISTFIXPATHSCMD
+        pathnames.h: _PATH_SSH_USER_RC modified near GPT _PATH_SSH_SYSTEM_RC
+        ssh_config: new RekeyLimit near GSI-OpenSSH defaults
+        version.h: SSH_HPN updated near GPT SSH_RELEASE
+
+
+    2013/04/01
+    ----------
+      Action: Merge
+        - orig base: OPENSSH_6_0P1_GSSAPI_20120527
+        - new base:  OPENSSH_6_2P1_GSSAPI_20130327
+      Conflicts:
+        version.h: update version as usual
+        Makefile.in: minor change to PATHS, LIBSSH_OBJS
+
+
+    2012/05/27
+    ----------
+      Action: Merge
+        - orig base: OPENSSH_5_9P1_GSSAPI_20110906
+        - new base: OPENSSH_6_0P1_GSSAPI_20120527
+      Conflicts:
+        version.h: update version as usual
+
+    2011/09/06
+    ----------
+      Action: Merge
+        - orig base: OPENSSH_5_8P2_GSSAPI_20110502
+        - new base: OPENSSH_5_9P1_GSSAPI_20110906
+      Conflicts:
+        Makefile.in: removal of ssh-rand-helper
+        configure.ac: changes near GSI code
+        ssh-add.c: change near init_pathnames() call
+        ssh-agent.c: change near init_pathnames() call
+        ssh-keyscan.c: change near init_pathnames() call
+        ssh.c: change near init_pathnames() call
+        sshd.c: change near init_pathnames() call
+        version.h: update version as usual
+
+    2011/05/02
+    ----------
+      Action: Merge
+        - orig base: OPENSSH_5_8P1_GSSAPI_20110304
+        - new base: OPENSSH_5_8P2_GSSAPI_20110502
+      Conflicts:
+        - version.h: the usual
+
+    2011/03/22
+    ----------
+      Action: Merge
+        - orig base: OPENSSH_5_6P1_GSSAPI_20110110
+        - new base: OPENSSH_5_8P1_GSSAPI_20110304
+      Conflicts:
+        - Makefile.in: LIBSSH_OBJS change near pathnames.o
+        - Makefile.in: $(MANFMT) but we gen man pages differently
+        - configure.ac: our customized CFLAGS replaced with OPENSSH_CHECK_CFLAG_COMPILE
+        - pathnames.h: new _PATH_HOST_DSA_KEY_FILE
+        - sftp.c: new errstr decl near our ssh_program decl
+        - ssh_config: whitespace near our GSI PreferredAuthentications
+        - version.h: GPT_VERSION as always
+
+    2011/01/10
+    ----------
+      Action: Merge
+        - orig base: OPENSSH_5_3P1_GSSAPI_20100305
+        - new base: OPENSSH_5_6P1_GSSAPI_20110110
+      Conflicts:
+        - Makefile.in: _PATH_SSH_PKCS11_HELPER added to pathnames.c instead of here
+        - Makefile.in: LIBSSH_OBJS re-ordered, scard-install removed upstream
+        - configure.ac: GSI changes in trunk not merged
+        - ssh_config: ProxyCommand line added upstream near GSI additions
+        - version.h: NCSA_VERSION constant updated on trunk
+
+    2010/03/05
+    ----------
+      Action: Merge
+        - orig base: OPENSSH_5_2P1_GSSAPI_20090904
+        - new base: OPENSSH_5_3P1_GSSAPI_20100305
+      Conflicts: None
+
+    2009/09/04
+    ----------
+      Action: Merge
+        - orig base: OPENSSH_5_2P1_GSSAPI_20090831
+        - new base: OPENSSH_5_2P1_GSSAPI_20090904
+      Conflicts: None
+
+    2009/08/31
+    ----------
+      Action: Merge
+        - orig base: OPENSSH_5_2P1_GSSAPI_20090506
+        - new base: OPENSSH_5_2P1_GSSAPI_20090831
+      Conflicts:
+        - Makefile.in: dependencies re-ordered
+        - version.h: NCSA_VERSION constant updated on trunk
+
+    2009/05/06
+    ----------
+      Action: Merge
+        - orig base: OPENSSH_5_2P1_GSSAPI_20090225
+        - new base: OPENSSH_5_2P1_GSSAPI_20090506
+      Conflicts:
+        - version.h: NCSA_VERSION constant updated on trunk
+
+
+    2009/02/25
+    ----------
+      Action: Merge
+        - orig base: OPENSSH_5_1P1_GSSAPI_20080730
+        - new base: OPENSSH_5_2P1_GSSAPI_20090225
+      Conflicts:
+        - ChangeLog: truncated by OpenSSH developers
+        - configure.ac: OpenSSH changes near GSI code
+        - version.h: NCSA_VERSION constant updated on trunk
+
+
+    2008/07/30
+    ----------
+      Action: Merge
+        - orig base: OPENSSH_5_0P1_GSSAPI_20080403
+        - new base: OPENSSH_5_1P1_GSSAPI_20080730
+      Conflicts:
+        - configure.ac: GSI section updates
+        - version.h: NCSA_VERSION constant updated on trunk
+
+    2008/04/03
+    ----------
+      Action: Merge
+        - orig base: OPENSSH_4_7P1_GSSAPI_20070912
+        - new base: OPENSSH_5_0P1_GSSAPI_20080403
+      Conflicts:
+        - configure.ac: globus-makefile-header updates on trunk
+        - version.h: NCSA_VERSION constant updated on trunk
+
+    2007/09/12
+    ----------
+      Action: Merge
+        - occurred on: GPT branch
+        - orig base: OPENSSH_4_6P1_GSSAPI_20070328
+        - new base: OPENSSH_4_7P1_GSSAPI_20070912
+      Conflicts:
+        - Makefile.in: kexgssc.o moved to its own line to make future merging easier
+        - sshd_config: OpenSSH 4.7p1 sets "Protocol 2" by default now
+        - version.h: NCSA_VERSION constant updated on trunk
+
+    2007/05/02
+    ----------
+      Action: Merge
+        - occurred on: GPT branch
+        - orig base: OPENSSH_4_5P1_20070218
+        - new base: OPENSSH_4_6P1_GSSAPI_20070328
+      Conflicts:
+        - ssh-keygen.c: change near init_pathnames()
+        - version.h: NCSA_VERSION constant updated on trunk
+
+    2007/02/18
+    ----------
+      Action: Merge
+        - occurred on: GPT branch
+        - orig base: OPENSSH_4_5P1_20070215
+        - new base: OPENSSH_4_5P1_20070218
+      Conflicts: None.
+
+    2007/02/15
+    ----------
+      Action: Merge
+        - occurred on: GPT branch
+        - orig base: OPENSSH_4_3P2_20060726
+        - new base: OPENSSH_4_5P1_20070215
+      Conflicts: 
+        - Makefile.in
+          new file bufbn.o
+        - configure.ac
+          PAM checks moved and updated.  Merged by hand.
+        - sftp-server.c
+          Comment moved.
+        - sshd_config
+          UsePam description changed, and we default to yes.
+        - version.h
+          NCSA_VERSION constant added on trunk.
+
+    2006/07/26
+    ----------
+      Action: Merge
+        - occurred on: GPT branch
+        - orig base: OPENSSH_4_2P1_GSSAPI_20051220
+        - new base: OPENSSH_4_3P2_20060726
+      Conflicts: 
+        - configure.ac
+          OpenSSH change was near GSI change. No real conflict.
+        - servconf.c
+          New sGsiAllowLimitedProxy config option.
+        - sftp.c
+          OpenSSH change near init_pathnames().
+        - ssh-keysign.c
+          OpenSSH change near init_pathnames().
+        - ssh_config
+          OpenSSH change near ForwardX11 yes
+        - version.h
+          Update to new package version information.	  
+
+    2005/12/20
+    ----------
+      Action: Merge
+        - occurred on: GPT branch
+        - orig base: OPENSSH_3_9P1_GSSAPI_20040818
+        - new base: OPENSSH_4_2P1_GSSAPI_20051220
+      Conflicts: 4
+        - Makefile.in
+	  kexgssc.o moved in Simon's patch
+	  new install-sysconf target from OpenSSH release
+	- configure.ac
+	  new --with-pid-dir section from OpenSSH release
+	- ssh-keyscan.c
+	  #include "hostfile.h" added from OpenSSH release
+	- version.h
+          Update to new package version information.	  
+
+    2004/08/19
+    ----------
+      Action: Merge
+        - occurred on: GPT branch
+        - orig base: OPENSSH_3_8_1P1_GSSAPI_20040713
+        - new base: OPENSSH_3_9P1_GSSAPI_20040818
+      Conflicts: 3
+        - Makefile.in
+          Include pathnames.o in LIBSSH_OBJS.
+        - pathnames.h
+          Set _PATH_SSH_KEY_SIGN to be an extern char pointer (instead of #defined).
+        - ssh-agent.c
+          Include pathnames.h.
+        - version.h
+          Update to new package version information.
+
+    2004/06/29
+    ----------
+      Action: Merge
+        - occurred on: GPT branch
+        - orig base: OPENSSH_3_8_1P1_GSSAPI_20040629
+        - new base: OPENSSH_3_8_1P1_GSSAPI_20040713
+      Conflicts: 0
+
+    2004/06/29
+    ----------
+      Action: Merge
+        - occurred on: GPT branch
+        - orig base: OPENSSH_3_8P1_GSSAPI_20040422
+        - new base: OPENSSH_3_8_1P1_GSSAPI_20040629
+      Conflicts: 4
+        - ChangeLog
+	    Old log entries were trimmed in the 3.8.1p1 release.
+	    Not sure why this generated a conflict.
+        - configure.ac
+	    Copyright statement added to head of configure.ac, which
+	    generated a conflict due to nearby $Id$ evil.
+        - session.c
+	    We do child_set_env("GLOBUS_LOCATION") on the branch, and
+            this conflicted with the child_set_env("LIBPATH") changes
+            on the trunk.  Merged in child_set_env("GLOBUS_LOCATION")
+	    with the new code.
+        - version.h
+	    Should always get a conflict here on version changes.
+	    Bumped version to OpenSSH_3.8.1P1 NCSA_GSSAPI_GPT_3.3.
+
+    2004/04/22
+    ----------
+      Action: Merge
+        - occurred on: GPT branch
+        - orig base: OPENSSH_3_8P1_GSSAPI_20040305
+        - new base: OPENSSH_3_8P1_GSSAPI_20040422
+      Conflicts: 0
+
+    2004/03/05
+    ----------
+      Action: Merge
+        - occurred on: GPT branch
+        - orig base: OPENSSH_3_8P1_GSSAPI_20040304
+        - new base: OPENSSH_3_8P1_GSSAPI_20040305
+      Conflicts: 0
+
+    2004/03/04
+    ----------
+      Action: Merge
+        - occurred on: GPT branch
+        - orig base: OPENSSH_3_7_1P2_GSSAPI_20040123
+        - new base: OPENSSH_3_8P1_GSSAPI_20040304
+      Conflicts: 3
+        - Makefile.in
+            acss.o added to LIBSSH_OBJS in OpenSSH release.
+	    conflicted because of nearby comment about LIBSSH_OBJS on
+	    gpt-branch.
+        - configure.ac
+	    bugfix on trunk ('==' should be '=') in globus-static
+	    section conflicted because earlier line differs between
+	    trunk and gpt-branch.
+	    code to add -lcrypto to $LIBS conflicted because base
+            OpenSSH change moved -lcrypto before $LIBS and trunk and
+            gpt-branch differed on whitespace.  accepted trunk version
+            with same whitespace to avoid future conflicts.
+	    OpenSSH base pid-dir code changed, causing conflict
+            because we drop this code on gpt-branch, as we want
+            pid-dir set at run-time based on $GL, not configure time.
+        - version.h
+            OpenSSH base version changed and patch version spec
+            conflicts with GPT version spec.  accepted OpenSSH base
+            version change and incremented GPT version spec to 3.1.
+            this will probably conflict every time from now on.
+
+    2004/01/23
+    ----------
+      Action: Merge
+        - occurred on: GPT branch
+        - orig base: OPENSSH_3_7_1P2_GSSAPI_20040119
+        - new base: OPENSSH_3_7_1P2_GSSAPI_20040123
+      Conflicts: 0
+
+    2004/01/19
+    ----------
+      Action: Merge
+        - occurred on: GPT branch
+        - orig base: OPENSSH_3_6_1P2_GSSAPI_20030721
+        - new base: OPENSSH_3_7_1P2_GSSAPI_20040119
+      Conflicts: many
+
+    2003/07/25
+    ----------
+      Action: Merge
+        - occurred on: GPT branch
+        - orig base: OPENSSH_3_6_1P2_GSSAPI_20030505
+        - new base: OPENSSH_3_6_1P2_GSSAPI_20030721
+      Conflicts: 0
+
+    2003/05/05
+    ----------
+      Action: Merge
+        - occurred on: GPT branch
+        - orig base: OPENSSH_3_6_1P1_GSSAPI_20030425
+        - new base: OPENSSH_3_6_1P2_GSSAPI_20030505
+      Conflicts: 0
+
+    2003/05/05
+    ----------
+      Action: Merge
+        - occurred on: GPT branch
+        - orig base: OPENSSH_3_6_1P1_GSSAPI_20030408
+        - new base: OPENSSH_3_6_1P1_GSSAPI_20030425
+      Conflicts: 2
+        - Makefile.in, configure.ac
+            caused by base changes to file
+
+    2003/04/10
+    ----------
+      Action: Merge
+        - occurred on: GPT branch
+        - orig base: OPENSSH_3_5P1_GSI_20030317
+        - new base: OPENSSH_3_6_1P1_GSSAPI_20030408
+      Conflicts: 2
+        - Makefile.in
+            caused by base changes to file
+        - ssh-agent.c
+            pathname changes on this branch
+
+    2003/03/17
+    ----------
+      Action: Merge
+        - occurred on: GPT branch (OPENSSH_3_1P1_GSSAPI_GPT-branch)
+	- original base: OPENSSH_3_5P1_GSI_20030227
+	- new base: OPENSSH_3_5P1_GSI_20030317
+      Conflicts: 0
+
+    2003/03/07
+    ----------
+      Action: Merge
+        - occurred on: GPT branch (OPENSSH_3_1P1_GSSAPI_GPT-branch)
+        - original base: OPENSSH_3_5P1_GSI_20021018
+        - new base: OPENSSH_3_5P1_GSI_20030227
+      Conflicts: 1
+        - configure.ac
+            cvs choked on my changes to the globus additions.  wasn't a "real" conflict.
+
+    2003/02/06
+    ----------
+      Action: Tag GPT branch as new release
+        - occurred on: GPT branch (OPENSSH_3_1P1_GSSAPI_GPT-branch)
+
+    2002/10/18
+    ----------
+      Action: Merge
+        - occurred on: GPT branch (OPENSSH_3_1P1_GSSAPI_GPT-branch)
+        - original base: OPENSSH_3_4P1_GSI_20021008
+        - new base: OPENSSH_3_5P1_GSI_20021018
+      Conflicts: 1
+        - Makefile.in
+            resolved by removing check-user and adding check-config.
+
+    2002/10/08
+    ----------
+      Action: Merge
+        - occurred on: GPT branch (OPENSSH_3_1P1_GSSAPI_GPT-branch)
+        - original base: OPENSSH_3_4P1_GSI_20020926
+        - new base: OPENSSH_3_4P1_GSI_20021008
+      Conflicts: 0
+
+    2002/09/26
+    ----------
+      Action: Merge
+        - occurred on: GPT branch (OPENSSH_3_1P1_GSSAPI_GPT-branch)
+        - original base: OPENSSH_3_4P1_GSI_20020924
+        - new base: OPENSSH_3_4P1_GSI_20020926
+      Conflicts: 0
+
+    2002/09/24
+    ----------
+      Action: Merge
+        - occurred on: GPT branch (OPENSSH_3_1P1_GSSAPI_GPT-branch)
+        - original base: OPENSSH_3_4P1_GSI_20020923
+        - new base: OPENSSH_3_4P1_GSI_20020924
+      Conflicts: 0
+
+    2002/09/23
+    ----------
+      Action: Merge
+        - occurred on: GPT branch (OPENSSH_3_1P1_GSSAPI_GPT-branch)
+        - original base: OPENSSH_3_4P1_GSI_20020701
+        - new base: OPENSSH_3_4P1_GSI_20020923
+      Conflicts: 1
+        - configure.ac
+            resolved by ignoring mainline changes and keeping the text that was
+            originally in the file on this branch.  (We require a specified flavor type
+            where the trunk can compensate in that case.)
+</pre>
+
+==Inactive branches==
+;OPENSSH_AFS_KRB5-branch
+:This is Jim Barlow's branch for NCSA AFS Kerberos patches. It is abandoned.  Jim's patches are now included in the trunk.
+;OPENSSH_GSSAPI_MULTI-branch
+:This branch contains Bin's work on Kerberos+GSI GSSAPI support. It was abandoned.
+;OPENSSH_GSSAPI_Protocol1-branch
+:This branch contains Bin's work for adding GSSAPI support for SSH protocol 1.  It has been merged to the trunk and abandoned.
