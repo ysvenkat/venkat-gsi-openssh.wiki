@@ -1,0 +1,215 @@
+==General principles==
+Any time you create a tag, [[GSI-OpenSSH/CVS_Tags|document it]].
+Never release without creating a CVS tag first.
+
+Read [http://cvsbook.red-bean.com/ The CVS Book] and/or [http://ximbiot.com/cvs/manual/ The CVS Manual].
+
+==Setting up a CVS workspace==
+The following steps will setup a CVS workspace for the procedures documented on this page and the [[GSI-OpenSSH/GPT_Procedures|GPT Procedures]] page.
+  export CVSROOT=":ext:cilogon.cvs.sourceforge.net:/cvsroot/cilogon"
+  cvs checkout gssapi-openssh
+  cd gssapi-openssh/
+  mv openssh trunk
+  cp -r trunk gpt-branch
+  cvs update -rGPT-branch gpt-branch
+  cp -r trunk vendor-branch
+  cvs update -rOPENSSH_PORTABLE_DIST vendor-branch
+
+==Updating to a new OpenSSH distribution==
+<ol>
+<li>Set $CVSROOT to ':ext:cilogon.cvs.sourceforge.net:/cvsroot/cilogon'.
+<li>Setup your CVS workspace as described above.
+<li>[ftp://ftp.openbsd.org/pub/OpenBSD/OpenSSH/portable/ Download] and untar the new distribution.  
+<li>If it doesn't contain a .cvsignore file, then copy the .cvsignore
+from cvs to the distribution directory.
+<li>Then, from the top-level
+directory of the distribution, run
+<blockquote>
+cvs import -m "Import of OpenSSH 4.6p1" gssapi-openssh/openssh OPENSSH_PORTABLE_DIST OPENSSH_4_6P1
+</blockquote>
+This command imports the current working directory to the vendor
+branch (named OPENSSH_PORTABLE_DIST) and assigns it a tag
+(OPENSSH_4_6P1, in this example).  Please name the tag according to
+the version number of the distribution and add a description of the
+tag below.
+The import command will display a message about running an additional
+cvs command to "help the merge" which you should ignore at this point.
+(We'll merge to the trunk later.)
+<li>Check if any files are removed:
+<blockquote>
+cvs rdiff -rOPENSSH_PORTABLE_DIST -rOPENSSH_4_6P1 gssapi-openssh/openssh
+</blockquote>
+Manually remove any files as needed from the OPENSSH_PORTABLE_DIST branch. (Need to document this...)
+<li>If [http://www.sxw.org.uk/computing/patches/openssh.html Simon] has released a new patch already, create a branch for it
+and check it in to cvs.
+<blockquote>
+cd <cvs workspace directory>/gssapi-openssh<br>
+cvs update vendor-branch<br>
+cp -r vendor-branch simon-branch<br>
+cd simon-branch<br>
+cvs tag -b OPENSSH_4_6P1_SIMON_20070312<br>
+cvs update -r OPENSSH_4_6P1_SIMON_20070312<br>
+patch < ~/openssh-4.6p1-gsskex-20070312.patch<br>
+cvs add ChangeLog.gssapi kexgssc.c kexgsss.c<br>
+cvs commit -m
+"http://www.sxw.org.uk/computing/patches/openssh-4.6p1-gsskex-20070312.patch
+committed to OPENSSH_4_6P1_SIMON_20070312 branch"<br>
+</blockquote>
+<li>If PSC has released a new [http://www.psc.edu/networking/projects/hpn-ssh/ HPN patch],
+then check that in too.  It will make merging much easier later.
+<blockquote>
+cd ..<br>
+cp -r simon-branch simon-branch-hpn<br>
+cd simon-branch-hpn<br>
+cvs tag -b OPENSSH_4_6P1_SIMON_20070312_HPN12v16<br>
+cvs update -r OPENSSH_4_6P1_SIMON_20070312_HPN12v16<br>
+patch < ~/openssh-4.6p1-hpn12v16.diff<br>
+cvs add HPN12-README cipher-ctr-mt.c<br>
+cvs commit -m
+"http://www.psc.edu/networking/projects/hpn-ssh/openssh-4.6p1-hpn12v16.diff.gz
+committed to OPENSSH_4_6P1_SIMON_20070312_HPN12v16 branch"<br>
+</blockquote>
+<li>Now we're ready to merge to the trunk.
+Checkout a trunk workspace with
+<blockquote>
+cvs checkout openssh<br>
+mv openssh trunk<br>
+cd trunk<br>
+</blockquote>
+or if you already have a workspace you want to use, make sure it's
+up-to-date and doesn't contain any uncommitted modifications.
+<li>Merge the changes between the previous vendor release and this
+release into your trunk workspace.  For example:
+<blockquote>
+cvs update -kk -jOPENSSH_4_5P1_SIMON_20061220_HPN12V14 -jOPENSSH_4_6P1_SIMON_20070312_HPN12v16
+</blockquote>
+The first -j argument gives the previous version and the second -j
+argument gives the new version.
+The -kk argument tells CVS to ignore CVS/RCS keywords in the source
+files.
+If new patches from Simon and PSC aren't available, you can merge just
+the OpenSSH changes:
+<blockquote>
+cvs update -kk -jOPENSSH_4_5P1 -jOPENSSH_4_6P1
+</blockquote>
+<li>Next, resolve any conflicts in the workspace
+<blockquote>
+grep -lR "<<<<" *
+</blockquote>
+<li>Then build and test
+the result.
+<blockquote>
+make -f Makefile.in distprep<br>
+./configure --prefix=$HOME/gsi-openssh --with-globus-flavor=gcc64dbg --with-pam<br>
+make install<br>
+</blockquote>
+Some useful tests are:
+<blockquote>
+./ssh -vvv -p 2222 localhost<br>
+./ssh -o 'GssapiKeyExchange no' -vvv -p 2222 localhost<br>
+./ssh -o 'GssapiAuthentication no' -o 'GssapiKeyExchange no' -vvv -p 2222 localhost<br>
+./sftp -oPort=2222 localhost<br>
+./ssh -vvv xd-login.opensciencegrid.org<br>
+./ssh -o 'GssapiKeyExchange no' -vvv xd-login.opensciencegrid.org<br>
+</blockquote>
+<li>Once you have all the conflicts resolved and you're confident the
+new version is working, checkin the changes.  For example:
+<blockquote>
+cvs commit -m "merged OpenSSH 3.5p1 to trunk"
+</blockquote>
+<li>Add an entry for the new vendor branch tags on the [[GSI-OpenSSH/CVS_Tags|tags page]]
+if you haven't already.
+</ol>
+
+==Releasing a new GSI/GSSAPI patch to OpenSSH==
+<ol>
+<li>Update version.h in the CVS trunk with the release name of the
+form GSI_GSSAPI_date.
+<li>The GSI/GSSAPI OpenSSH is created from the CVS trunk.  Before
+making a release, tag the current state of the trunk.  Run the
+following command in an up-to-date trunk workspace:
+<blockquote>
+cvs tag OPENSSH_3_5P1_GSSAPI_20021018
+</blockquote>
+with a tag name of the form OPENSSH_version_GSSAPI_date
+and update [[GSI-OpenSSH/CVS_Tags|this page]] with a description of the new tag.
+<li>To make the patch, you can use
+[[GSI-OpenSSH/make_gssapi_patch|this script]].
+It assumes the latest openssh distribution is untarred in your home
+directory (for example, ~/openssh-3.5p1).
+It takes two arguments: the openssh version and the corresponding
+vendor branch tag.  For example,
+<blockquote>
+./make_gssapi_patch 3.5p1 OPENSSH_PORTABLE_DIST
+</blockquote>
+will create openssh-3.5p1-gssapi.patch in the current working directory.
+You should review the script before running it for the first time to
+make sure the assumptions it makes are OK for your system.
+<li>
+Sign the patch:
+<blockquote>
+gpg -ab openssh-3.5p1-gssapi.patch
+</blockquote>
+<li>
+Put the patch and PGP signature file on the GSI-OpenSSH home page.
+scp it to 
+osage.ncsa.uiuc.edu:/afs/ncsa/web/grid.ncsa.uiuc.edu/htdocs/ssh/dl/patch,
+changing the name to openssh-version-date.patch and update/create the openssh-version.patch
+symbolic link to point to it.
+</ol>
+
+==Merging from trunk to GPT branch==
+
+${NEWBASE} refers to the new trunk tag (example: OPENSSH_4_6P1_GSSAPI_20070328) that you are merging to the GPT branch to create a new GPT package.
+  export NEWBASE=OPENSSH_4_6P1_GSSAPI_20070328
+
+Setup your CVS workspace as described above and change to the gpt-branch directory.
+Make sure your workspace is up-to-date with all local changes committed:
+  cvs update
+  cvs commit
+
+Tag the repository before the merge.
+
+  cvs tag ${NEWBASE}_GPT-premerge
+
+Merge the changes from your original base merge point to your new 
+base merge point.
+
+  cvs update -kk -jOPENSSH_GSI_GPT_BASE -j${NEWBASE}
+
+Add any new files to the branch.  Run:
+
+  cvs diff -rOPENSSH_GSI_GPT_BASE -r${NEWBASE} > /dev/null 2> /tmp/cvs.out
+  grep OPENSSH_GSI_GPT_BASE /tmp/cvs.out
+
+For each "tag OPENSSH_GSI_GPT_BASE is not in file", run:
+
+  cvs update -jGPT-branch -jHEAD <filename>
+
+Retrieve a list of any conflicts that were discovered as a result 
+of the merge.
+
+  grep -l "<<<<" *
+
+Resolve all of the conflicts in each of the listed files, keeping notes as you go.
+
+Add an entry to [[GSI-OpenSSH/CVS_Tags#GPT-branch]] detailing your 
+merge action, along with noting conflicts that occurred and any 
+interesting changes you had to make to resolve them.
+
+Move OPENSSH_GSI_GPT_BASE.
+
+  cvs tag -F -r ${NEWBASE} OPENSSH_GSI_GPT_BASE
+
+Commit all of the files in your working directory to the 
+repository and tag the working directory as merged.
+
+  cvs commit -m "merged ${NEWBASE} to GPT-branch"
+  cvs tag ${NEWBASE}_GPT-merged
+
+Try a test build/install.
+
+  ./make_gpt_dist
+  gpt-build -force -verbose gsi_openssh-*.tar.gz gcc64dbg
+
+See [[GSI-OpenSSH/GPT_Procedures]] for the next step: releasing GPT packages.
