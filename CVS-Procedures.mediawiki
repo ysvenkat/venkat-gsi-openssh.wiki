@@ -1,5 +1,5 @@
 ==General principles==
-Any time you create a tag, [[GSI-OpenSSH/CVS_Tags|document it]].
+Any time you create a tag, [[CVS_Tags|document it]].
 Never release without creating a CVS tag first.
 
 Read [http://cvsbook.red-bean.com/ The CVS Book] and/or [http://ximbiot.com/cvs/manual/ The CVS Manual].
