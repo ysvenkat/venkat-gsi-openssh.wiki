@@ -2,6 +2,8 @@
 This is the vendor branch for OpenSSH.
 Import new OpenSSH releases to this branch.
 <ul>
+<li>OPENSSH_7_0P1<br>
+  OpenSSH 7_0p1 imported to vendor branch.
 <li>OPENSSH_6_9P1<br>
   OpenSSH 6.9p1 imported to vendor branch.
 <li>OPENSSH_6_8P1<br>
