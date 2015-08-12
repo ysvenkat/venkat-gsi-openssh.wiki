@@ -194,6 +194,8 @@ Import new OpenSSH releases to this branch.
 ==Trunk==
 The trunk contains GSSAPI-enabled OpenSSH.
 <ul>
+<li>OPENSSH_7_0P1_GSSAPI_20150812<br>
+  Update to OpenSSH 7.0p1.
 <li>OPENSSH_6_9P1_GSSAPI_20150707<br />
   Update to OpenSSH 6.9p1.
 <li>OPENSSH_6_8P1_GSSAPI_20150323<br>
