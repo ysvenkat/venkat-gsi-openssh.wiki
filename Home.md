@@ -17,3 +17,23 @@ Next step was adding the GSI parts:
     git tag OPENSSH_7_0P1_GSSAPI_20150812
     git push origin
     git push origin OPENSSH_7_0P1_GSSAPI_20150812
+
+Update to openssh-7.1p1:
+
+    create pull request on github: https://github.com/ncsa/gsi-openssh/pull/5
+    git checkout -b openssh-V_7_1 master
+    git pull https://github.com/openssh/openssh-portable.git V_7_1
+    # resolve conflict in version.h
+    git add version.h
+    # test
+    make -f distprep Makefile.in 
+    make -f Makefile.in distprep
+    ./configure --prefix=$HOME/gsi-openssh --with-globus-flavor=gcc64dbg --with-pam
+    make install
+    myproxy-logon -s tfca.ncsa.illinois.edu
+    ./ssh -vvv xd-login.opensciencegrid.org
+    git commit
+    git checkout master
+    git merge --no-ff openssh-V_7_1
+    git push origin master
+    make release: https://github.com/ncsa/gsi-openssh/releases/tag/7.1p1-20150821
