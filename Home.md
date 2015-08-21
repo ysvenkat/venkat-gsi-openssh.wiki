@@ -23,7 +23,7 @@ Update to openssh-7.1p1:
     create pull request on github: https://github.com/ncsa/gsi-openssh/pull/5
     git checkout -b openssh-V_7_1 master
     git pull https://github.com/openssh/openssh-portable.git V_7_1
-    # resolve conflict in version.h
+    # resolve conflict in version.h (and increment NCSA_VERSION)
     git add version.h
     # test
     make -f distprep Makefile.in 
