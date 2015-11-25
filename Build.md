@@ -1,5 +1,8 @@
 Code can be built as follows:
 
+Start by setting the GLOBUS_LOCATION environment variable to the location of your Globus Toolkit installation (typically /usr). Globus Toolkit can be installed from [here](http://toolkit.globus.org/toolkit/).
+
+`export GLOBUS_LOCATION=/usr; `
 `make -f Makefile.in distprep; `
 `./configure --prefix=$HOME/gsi-openssh --with-globus-flavor=gcc64dbg --with-pam`
 `[adjust --prefix value in the above as appropriate]`
