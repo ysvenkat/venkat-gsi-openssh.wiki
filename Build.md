@@ -4,7 +4,7 @@ Start by setting the GLOBUS_LOCATION environment variable to the location of you
 
 `export GLOBUS_LOCATION=/usr; `
 `make -f Makefile.in distprep; `
-`./configure --prefix=$HOME/gsi-openssh --with-globus-flavor=gcc64dbg --with-pam`
+`./configure --prefix=$HOME/gsi-openssh --with-globus-flavor=gcc64dbg --with-pam --with-nerscmod --with-tcp-wrappers`
 `[adjust --prefix value in the above as appropriate]`
 `make install`
 
