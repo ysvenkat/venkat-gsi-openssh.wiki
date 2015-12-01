@@ -2,6 +2,8 @@ Code can be built as follows:
 
 Start by setting the GLOBUS_LOCATION environment variable to the location of your Globus Toolkit installation (typically /usr). Globus Toolkit can be installed from [here](http://toolkit.globus.org/toolkit/). Also, make sure you have the latest pig-config installed.
 
+### CentOS 6 example:
+
 `curl -O http://pkgconfig.freedesktop.org/releases/pkg-config-0.29.tar.gz`
 
 `tar xf pkg-config-0.29.tar.gz; cd pkg-config-0.29`
