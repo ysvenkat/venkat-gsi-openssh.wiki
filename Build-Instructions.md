@@ -8,7 +8,7 @@ Start by setting the GLOBUS_LOCATION environment variable to the location of you
 
 `tar xf pkg-config-0.29.tar.gz; cd pkg-config-0.29; ./configure`
 
-NOTE: If the configure command fails, you may need to supply `--with-internal-glib` to the configure command. 
+NOTE: If the configure command fails, you may need to supply `--with-internal-glib` to the configure command line. 
 
 `make`
 
