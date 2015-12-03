@@ -23,7 +23,7 @@ NOTE: If the configure command fails, you may need to supply `--with-internal-gl
 
 `make -f Makefile.in distprep`
 
-`./configure --prefix=$HOME/gsi-openssh --with-globus-flavor=gcc64dbg --with-pam --with-nerscmod --with-tcp-wrappers`
+`./configure --prefix=$HOME/gsi-openssh.install --with-globus-flavor=gcc64dbg --with-pam --with-nerscmod --with-tcp-wrappers`
 
 NOTE: adjust `--prefix` value in the above as appropriate
 
